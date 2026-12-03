@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "package_version": "1.4.0",
-  "url": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.4.0_iphoneos-arm.deb",
-  "sha256": "726dfb75818fda9108df31be949d36ac3e3ca4024891f5ceeb0e9c0eda9fbdbe",
-  "size": 886568,
-  "notes": "Bản 1.4.0: Tự động phát: hết video, thẻ «Tiếp theo» đếm 5 giây (Huỷ / Phát ngay) rồi phát tiếp video liên quan, như YouTube;  khi khoá màn hình hoặc đang «Chỉ nghe» thì phát tiếp luôn. Bật / tắt ở Cài đặt → Tự động phát hoặc nút ⋯ của trình phát; Trang chủ thêm các mục Âm nhạc, Trẻ em, Tin tức, Thể thao, Trò chơi, Phim; Cuối video, giờ hiện tại không còn lớn hơn thời lượng",
-  "sig": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.4.0_iphoneos-arm.deb.sig",
-  "sig_sha256": "17bfcfe95c4c92b8b5635c59186a28566f872923433f9f749dfb08914f8561c0"
+  "version": "1.5.0",
+  "package_version": "1.5.0",
+  "url": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.0_iphoneos-arm.deb",
+  "sha256": "403f1f28c5037929449bbf86114b64b96f1ae7506c166743060aece9e5902446",
+  "size": 928264,
+  "notes": "Bản 1.5.0: Danh sách phát: link playlist YouTube (cả link video có `&list=`) mở trang playlist với «Phát tất cả», «Trộn bài», «Lưu vào Thư viện»;  video trong danh sách tự sang bài kế; Khi phát danh sách: thanh ⏮ / ⏭, trộn bài, lặp lại (cả danh sách / 1 video), chạm tên danh sách để chọn bài;  «Chỉ nghe» và màn khoá cũng ⏮ / ⏭ được; Danh sách của bạn, lưu trên máy: tab «Thư viện» (thay «Lịch sử») có «Xem sau» và các danh sách tự tạo;  nút «Lưu» trên trang video;  nhấn giữ một video để «Phát tiếp theo», «Lưu vào Xem sau», «Lưu vào danh sách…»;  sửa thứ tự, đổi tên, xoá; Bấm là phát ngay: chạm một video là phát luôn, từ chỗ đang xem dở (tắt được ở Cài đặt → Phát video); Sửa lỗi: tìm kiếm, video liên quan, playlist đôi khi chỉ hiện 2 video;  trên iPhone thanh thu nhỏ che mất cuối các menu chọn",
+  "sig": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.0_iphoneos-arm.deb.sig",
+  "sig_sha256": "383ecab21c8f78cff6fc1fedd3ce6771aaf7a8c9ce79bdf0207e4ecaf95c5d15"
 }

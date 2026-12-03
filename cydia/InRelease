@@ -4,32 +4,32 @@ Hash: SHA256
 Origin: TubeMini
 Label: TubeMini
 Suite: stable
-Version: 1.4.0
+Version: 1.5.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: TubeMini — YouTube cho iPad và iPhone iOS 5 – 8
-Date: Mon, 30 Nov 2026 07:03:22 UTC
+Date: Thu, 03 Dec 2026 04:32:16 UTC
 MD5Sum:
- 07aba7c66d6da2989cee6e2fb373f35c 14795 Packages
- 80bfc59b4f88f45a295b94c72ed37d14 2888 Packages.gz
- f44892b88b5a21a4a9352ed729630d62 2988 Packages.bz2
+ 32ad7c855d799cfe4894421e43978895 15540 Packages
+ b186f895b4db998d7d020dcc4157091b 3005 Packages.gz
+ f089239eff1cb1ff2fee608ea11c65bd 3094 Packages.bz2
 SHA256:
- 5472f7fa3d5fb1be6a2a8b650cb0c5f96c4e5c72009376668ec7b4d6982cf038 14795 Packages
- c0011c63b41296ef20f615eb1eb45f01edc3fab88cbcf2beb23f270490dcadfd 2888 Packages.gz
- e5685bfb1a0dd5becfdc77a3cf1356d50119251512f49ec1906afdce21040df8 2988 Packages.bz2
+ f258397fdadbc85e742218cf45a62efbb59714c69666d3135872ae1f9808e0dc 15540 Packages
+ 49fcdf1c7de62e4fcd6e1575ad8907c02b0726709cc38eb6d0c361e76e89cdf4 3005 Packages.gz
+ a5912c231f335b6c148e7bfae6de08d80a1fedb055ca608eaaab58bdfe7f4198 3094 Packages.bz2
 
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEE0SK1lMfjq5VEdeiQO7SZBmFICj0FAmsNH7sACgkQO7SZBmFI
-Cj1s9Av9GY2cBXIBATEW14zlq14CtBERPdLbcfdjAezgKt1jKyXI+QqBaPPjx4ZR
-ijbQxhvECnpuFRGo7DIL4Yizr3IortJW3AEIrczyhsBhhqr7v4/kGtzcwRB0Afsf
-fXiiN7LaDCp2ggPyN7rHAKfrBwsbO0U70I5rpYOmKtjbdrRpQiI/Vc1uBd/65OaE
-wQcbqyfUPniCLj281s48yCB5uTknV9+EpbqS9nBRA2Xk5vi6biJGiEsGZo8WY1k2
-Xkfy+etcxYwVoCEoIVd/oVOt4GO+tf7jRWgisxgxJiCrrLc4gdJyGvFy5M+PHWvK
-zpFqhGA47kB3WVBzyzB4wRGFV58KF9GUMC6y8DVTn69QJhKDHnM8gXXjNVwy+KV2
-Wcu429kjTw9u9uksrmt51W+CjqPTA96Bj+PKDDpcLyxww9PcsRb4+dnFdN9PC52a
-LKA7bjBpQvgp1D+tmVZPXQj5BNe3OI7BHFwBkC7FIrnK7ISzS+lUhfmmLJ2wGGh+
-PuVxI4Jn
-=gxmT
+iQGzBAEBCAAdFiEE0SK1lMfjq5VEdeiQO7SZBmFICj0FAmsQ8NEACgkQO7SZBmFI
+Cj1FWAv+LhfTUxBr3zMKxXwbVBYZeW4dHGbkJczPBudfsn9exc2fEmFQDfTcf0Jc
+JgqUH6KUyJlc7FYGjX3XXxeHYnshu7ey89Ey+s3euGYKwDYgA1fs35flT/vimB0K
+uucjALWR06a6rcMolG3MTkocY/4ZhhknifsyF3ZCNncpiR5OWb/92DuVadS+J0SH
+g0mhNn54SEgUcmxagvCVAnlqAszJMRQyEnwsUI8bdnvFVaxrExT6Y0xlaRe/4UPq
+kOtT9HcELO48gdUcBypZR44D312cn5L2obTLPao/kZIUlIB+GVycHGA9SExeoJks
+G8cD6MAh5ROWhF59/i8GutfcQA65FvQQ251jcpNJFHonZeDTW4gGrrfa3y7PzdTq
+HmI1DcH/Km++O0h8WbDwx3QDdgTGwwdg7AAZbn5ealKTOaeBqGbxICf/Vtvgcj6b
+e8n3XJW10pzOIVqDt8kPx58+G1gQBH7UbT/D0Q/ShmlPrq/RHOoBTDAZEiv6VTn3
+Q3vdl+Od
+=2iBm
 -----END PGP SIGNATURE-----

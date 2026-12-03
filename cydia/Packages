@@ -377,3 +377,22 @@ MD5sum: b02cf1b1d0361abe060fadbda2d58456
 SHA1: da9f6751b2881b95354b040d4fba78e73fbb0d5e
 SHA256: 726dfb75818fda9108df31be949d36ac3e3ca4024891f5ceeb0e9c0eda9fbdbe
 Installed-Size: 1832
+
+Package: vn.tubemini.io
+Name: TubeMini
+Version: 1.5.0
+Architecture: iphoneos-arm
+Description: Ung dung YouTube cho iPad va iPhone iOS 5 - 8. Dang ky dia chi may chu qua bot Telegram @tube_mini_bot.
+Maintainer: TubeMini <https://github.com/TubeMini>
+Author: TubeMini <https://github.com/TubeMini>
+Section: Multimedia
+Depends: firmware (>= 5.0)
+Homepage: https://repo.caominh.net/tubemini/
+Depiction: https://tubemini.github.io/cydia/depiction/
+Icon: file:///Applications/TubeMini.app/Icon-114.png
+Filename: debs/vn.tubemini.io_1.5.0_iphoneos-arm.deb
+Size: 928264
+MD5sum: 66395ca001f0157affec199794c7e9d6
+SHA1: 2c4b3c010392703163e7d17e81afae52d000c392
+SHA256: 403f1f28c5037929449bbf86114b64b96f1ae7506c166743060aece9e5902446
+Installed-Size: 1932
