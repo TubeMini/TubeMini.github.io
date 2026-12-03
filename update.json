@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
-  "package_version": "1.5.0",
-  "url": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.0_iphoneos-arm.deb",
-  "sha256": "403f1f28c5037929449bbf86114b64b96f1ae7506c166743060aece9e5902446",
-  "size": 928264,
-  "notes": "Bản 1.5.0: Danh sách phát: link playlist YouTube (cả link video có `&list=`) mở trang playlist với «Phát tất cả», «Trộn bài», «Lưu vào Thư viện»;  video trong danh sách tự sang bài kế; Khi phát danh sách: thanh ⏮ / ⏭, trộn bài, lặp lại (cả danh sách / 1 video), chạm tên danh sách để chọn bài;  «Chỉ nghe» và màn khoá cũng ⏮ / ⏭ được; Danh sách của bạn, lưu trên máy: tab «Thư viện» (thay «Lịch sử») có «Xem sau» và các danh sách tự tạo;  nút «Lưu» trên trang video;  nhấn giữ một video để «Phát tiếp theo», «Lưu vào Xem sau», «Lưu vào danh sách…»;  sửa thứ tự, đổi tên, xoá; Bấm là phát ngay: chạm một video là phát luôn, từ chỗ đang xem dở (tắt được ở Cài đặt → Phát video); Sửa lỗi: tìm kiếm, video liên quan, playlist đôi khi chỉ hiện 2 video;  trên iPhone thanh thu nhỏ che mất cuối các menu chọn",
-  "sig": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.0_iphoneos-arm.deb.sig",
-  "sig_sha256": "383ecab21c8f78cff6fc1fedd3ce6771aaf7a8c9ce79bdf0207e4ecaf95c5d15"
+  "version": "1.5.1",
+  "package_version": "1.5.1",
+  "url": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.1_iphoneos-arm.deb",
+  "sha256": "a735983e5e3f1c8d1e44105b3c720c051599d5b442ea76f3aca72292be8d9f83",
+  "size": 930162,
+  "notes": "Bản 1.5.1: ⏮ / ⏭ luôn có ở trình phát (⏮ ⟲10 ▶ ⟳10 ⏭), kể cả khi xem video lẻ: ⏭ sang video tiếp theo (video liên quan, như «Tự động phát» — bấm được cả khi tắt tự phát), ⏮ về đầu video hoặc về video vừa xem trước đó;  lùi rồi bấm ⏭ là về lại đúng video vừa rời; Thanh «Chỉ nghe» cũng có ⏮ / ⏭ (cạnh −15 / +15 giây;  iPhone dọc: ⏮ ▶ ⏭);  chuyển từ video sang «Chỉ nghe» vẫn lùi được về các video trước; Màn khoá, tai nghe: ⏮ / ⏭ khi xem video lẻ là video trước / sau («Chỉ nghe» không danh sách vẫn là −15 / +15 giây); Sửa lỗi: hết «Hàng chờ» (Phát tiếp theo) và sang video liên quan, app lại phát lại các video của hàng chờ",
+  "sig": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.1_iphoneos-arm.deb.sig",
+  "sig_sha256": "fb858588d2d99658438aa4120e660c0fda7292d6206c5cdfff8dd00bc557f0b8"
 }
