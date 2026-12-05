@@ -1,17 +1,17 @@
 Origin: TubeMini
 Label: TubeMini
 Suite: stable
-Version: 1.5.1
+Version: 1.5.2
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: TubeMini — YouTube cho iPad và iPhone iOS 5 – 8
-Date: Thu, 03 Dec 2026 05:38:51 UTC
+Date: Sat, 05 Dec 2026 08:47:32 UTC
 MD5Sum:
- 2802c5ac5f6fb3cb46ad311f88741a1b 16285 Packages
- d22be43afb9236946ede7c537db69480 3109 Packages.gz
- 6833d8cf0475e41def33191291e9fc39 3198 Packages.bz2
+ 7c5feff98a547909cef7cfb1aa6199c1 17030 Packages
+ 23dd7cf7248efee93a7931ca6e98beff 3212 Packages.gz
+ cf731e30f59cb43621101d4a59900f8a 3285 Packages.bz2
 SHA256:
- 60491bcc5b71fc82f4739c0bf10be3ee76df2406e2053cd653b7e9748a9742ef 16285 Packages
- f8288ac1544e2fc2760854d2125e20e07a5dca84d72cb6e77be681fc41fd15b6 3109 Packages.gz
- 13d21edec044a1d18f5e2123243918fe2ab57872871d6ae4f24310d239550c24 3198 Packages.bz2
+ 1f449cf98e9749a12dfdf0892830f045582d0699c06dc10fa6ad6eb019e7f543 17030 Packages
+ 2e73756173d132cae6bc71445747c6b1cf5a74c2011f6d4f68a30e9052bfd396 3212 Packages.gz
+ 140d04a98d4ba99cf1b4a0047f7de64d30d55c457009400b0655fe3e9788d616 3285 Packages.bz2

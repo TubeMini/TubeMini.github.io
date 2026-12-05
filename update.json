@@ -1,10 +1,10 @@
 {
-  "version": "1.5.1",
-  "package_version": "1.5.1",
-  "url": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.1_iphoneos-arm.deb",
-  "sha256": "a735983e5e3f1c8d1e44105b3c720c051599d5b442ea76f3aca72292be8d9f83",
-  "size": 930162,
-  "notes": "Bản 1.5.1: ⏮ / ⏭ luôn có ở trình phát (⏮ ⟲10 ▶ ⟳10 ⏭), kể cả khi xem video lẻ: ⏭ sang video tiếp theo (video liên quan, như «Tự động phát» — bấm được cả khi tắt tự phát), ⏮ về đầu video hoặc về video vừa xem trước đó;  lùi rồi bấm ⏭ là về lại đúng video vừa rời; Thanh «Chỉ nghe» cũng có ⏮ / ⏭ (cạnh −15 / +15 giây;  iPhone dọc: ⏮ ▶ ⏭);  chuyển từ video sang «Chỉ nghe» vẫn lùi được về các video trước; Màn khoá, tai nghe: ⏮ / ⏭ khi xem video lẻ là video trước / sau («Chỉ nghe» không danh sách vẫn là −15 / +15 giây); Sửa lỗi: hết «Hàng chờ» (Phát tiếp theo) và sang video liên quan, app lại phát lại các video của hàng chờ",
-  "sig": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.1_iphoneos-arm.deb.sig",
-  "sig_sha256": "fb858588d2d99658438aa4120e660c0fda7292d6206c5cdfff8dd00bc557f0b8"
+  "version": "1.5.2",
+  "package_version": "1.5.2",
+  "url": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.2_iphoneos-arm.deb",
+  "sha256": "be1e703cb1992fad5111a0b0f223cea1aee882c5b9e3c6f5b7850ea3f4d9c4cb",
+  "size": 931934,
+  "notes": "Bản 1.5.2: Sửa lỗi: một số video (thường ở 1080p) đứng hình hoặc màn đen mà nút vẫn báo đang phát. Nay trình phát thử phát tiếp vài lần, mở lại luồng, rồi lấy link mới và hỏi «Thử 360p?» thay vì đứng mãi; Video không tải được sau 25 giây cũng báo lỗi như vậy, thay vì quay mãi",
+  "sig": "https://tubemini.github.io/cydia/debs/vn.tubemini.io_1.5.2_iphoneos-arm.deb.sig",
+  "sig_sha256": "37772a20ca491cf9cddf93d4f5d9e706c2f0cec5c48af82a93bf9a86b4873438"
 }
